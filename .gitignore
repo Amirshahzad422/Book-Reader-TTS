@@ -31,8 +31,6 @@ yarn-error.log*
 .pnpm-debug.log*
 
 # env files (can opt-in for committing if needed)
-.env*
-.env.local
 
 # vercel
 .vercel
@@ -52,7 +50,6 @@ test-audio.mp3
 
 # IDE
 .idea/
-.vscode/
 *.swp
 *.swo
 *~
@@ -60,3 +57,7 @@ test-audio.mp3
 # OS
 Thumbs.db
 .DS_Store
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
